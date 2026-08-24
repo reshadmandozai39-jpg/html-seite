@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>HTML-Grundlagen-Beispiel</title>
+		<link href="src/logo.jpg" />
+	</head>
+	<body>
+		<header>
+			<img src="src/logo.jpg" alt="Logo" width="120" />
+			<h1>LOGO/TITEL</h1>
+			<nav>
+				<ul>
+					<li><a href="#home">Startseite</a></li>
+					<li><a href="#about">Über mich</a></li>
+					<li><a href="#contact">Kontakt</a></li>
+				</ul>
+			</nav>
+		</header>
+
+		<main>
+			<section id="home">
+				<h1>Willkommen auf unserer Seite!</h1>
+				<p>
+					Schön, dass du hier bist. Auf dieser Seite zeigen wir dir, wer wir
+					sind und was uns wichtig ist. Schau dich in Ruhe um und entdecke
+					unsere Bilder, Videos und Angebote.
+				</p>
+				<video width="640" controls autoplay muted loop>
+					<source src="src/movie.mp4" type="video/mp4" />
+					Dein Browser unterstützt kein Video.
+				</video>
+			</section>
+
+			<hr />
+
+			<aside>
+				<h3>Spezialangebote</h3>
+				<p>Aktuelle Neuigkeiten</p>
+				<p>Angebote der Woche</p>
+
+				<h3>Schnellzugriff</h3>
+				<p>Über mich</p>
+				<p>Kontakt</p>
+			</aside>
+
+			<section id="about">
+				<h2>Über Uns</h2>
+				<article>
+					<img src="src/logo6.jpg" alt="Beispielbild Über Uns" width="300" />
+					<p>
+						Wir sind ein kleines, motiviertes Team, das mit Leidenschaft an
+						unseren Projekten arbeitet. Seit unserer Gründung legen wir grossen
+						Wert auf Qualität, Ehrlichkeit und den persönlichen Kontakt zu
+						unseren Kundinnen und Kunden.
+					</p>
+				</article>
+			</section>
+
+			<hr />
+
+			<section>
+				<h2>Bildgalerie</h2>
+				<table>
+					<tr>
+						<td>
+							<figure>
+								<img src="src/logo.jpg" alt="Bild 1" width="100" />
+								<figcaption>Unser Logo</figcaption>
+							</figure>
+						</td>
+						<td>
+							<figure>
+								<img src="src/logo2.jpg" alt="Bild 2" width="100" />
+								<figcaption>Unser Team</figcaption>
+							</figure>
+						</td>
+					</tr>
+					<tr>
+						<td>
+							<figure>
+								<img src="src/logo3.jpeg" alt="Bild 3" width="100" />
+								<figcaption>Unsere Arbeit</figcaption>
+							</figure>
+						</td>
+						<td>
+							<figure>
+								<img src="src/logo4.jpeg" alt="Bild 4" width="100" />
+								<figcaption>Unsere Kunden</figcaption>
+							</figure>
+						</td>
+					</tr>
+				</table>
+			</section>
+
+			<hr />
+
+			<section>
+				<h2>Listenelemente</h2>
+				<ul>
+					<li>Persönliche Beratung</li>
+					<li>Faire Preise</li>
+				</ul>
+				<ol>
+					<li>Anfrage senden</li>
+					<li>Termin vereinbaren</li>
+				</ol>
+				<p><strong>Wir freuen uns auf dich!</strong></p>
+			</section>
+
+			<hr />
+
+			<section>
+				<h2>Unser Standort</h2>
+				<img src="src/logo5.jpg" alt="Standort" width="300" />
+				<p>
+					Unser <strong>Büro</strong> befindet sich in der
+					<span style="color: #1a73e8">Musterstrasse 12</span>,
+					<em>8000 Zürich</em>. Wir sind <mark>von Montag bis Freitag</mark> für
+					Sie da.
+				</p>
+				<p>
+					<span style="font-weight: bold">Öffnungszeiten:</span> Wir freuen uns
+					auf Ihren <em>Besuch</em> und beraten Sie gerne
+					<strong>persönlich</strong> vor Ort.
+				</p>
+			</section>
+
+			<hr />
+
+			<section>
+				<h2>Audio Beispiel</h2>
+				<audio controls>
+					<source src="src/audio.mp3" type="audio/mpeg" />
+					Dein Browser unterstützt kein Audio.
+				</audio>
+
+				<h4>
+					<svg
+						width="24"
+						height="24"
+						viewBox="0 0 24 24"
+						fill="none"
+						stroke="currentColor"
+						stroke-width="2"
+						stroke-linecap="round"
+						stroke-linejoin="round"
+						aria-hidden="true">
+						<path d="M3 21c3 0 6-1 9-4s4-6 4-9c-3 0-6 1-9 4s-4 6-4 9z" />
+						<path d="m21 3-2 2m-6 6-2 2m6-6-8 8m2-10 2 2m4 4 2 2" />
+					</svg>
+					Video von YouTube
+				</h4>
+				<iframe
+					width="560"
+					height="315"
+					src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+					title="YouTube video player"
+					frameborder="0"
+					allow="
+						accelerometer;
+						autoplay;
+						clipboard-write;
+						encrypted-media;
+						gyroscope;
+						picture-in-picture;
+						web-share;
+					"
+					allowfullscreen></iframe>
+			</section>
+		</main>
+
+		<footer id="contact">
+			<hr />
+			<p><strong>LOGO/TITEL</strong></p>
+			<p>&copy; Copyright <time datetime="2026">2026</time></p>
+
+			<h4>Kontakt &amp; Registrierung</h4>
+			<form>
+				<p>
+					<label for="name">Name:</label><br />
+					<input
+						type="text"
+						id="name"
+						name="name"
+						placeholder="Dein Name"
+						required />
+				</p>
+				<p>
+					<label for="email">E-Mail:</label><br />
+					<input
+						type="email"
+						id="email"
+						name="email"
+						placeholder="name@beispiel.com"
+						required />
+				</p>
+				<p>
+					<label for="password">Passwort:</label><br />
+					<input
+						type="password"
+						id="password"
+						name="password"
+						placeholder="Mindestens 8 Zeichen"
+						minlength="8"
+						required />
+				</p>
+				<p>
+					<label for="age">Alter:</label><br />
+					<input
+						type="number"
+						id="age"
+						name="age"
+						min="1"
+						max="120"
+						placeholder="number"
+						required />
+				</p>
+				<p>
+					<label for="birthdate">Geburtsdatum:</label><br />
+					<input type="date" id="birthdate" name="birthdate" />
+				</p>
+				<p>
+					<label for="country">Land:</label><br />
+					<select id="country" name="country">
+						<option value="ch">Schweiz</option>
+						<option value="de">Deutschland</option>
+						<option value="at">Österreich</option>
+					</select>
+				</p>
+				<fieldset>
+					<legend>Themenbereich</legend>
+					<input
+						type="radio"
+						id="allgemein"
+						name="thema"
+						value="allgemein"
+						checked />
+					<label for="allgemein">Allgemein</label><br />
+					<input type="radio" id="support" name="thema" value="support" />
+					<label for="support">Support</label><br />
+					<input type="radio" id="feedback" name="thema" value="feedback" />
+					<label for="feedback">Feedback</label>
+				</fieldset>
+				<p>
+					<label for="message">Nachricht:</label><br />
+					<textarea
+						id="message"
+						name="message"
+						rows="4"
+						placeholder="Deine Nachricht ..."></textarea>
+				</p>
+				<p>
+					<input type="checkbox" id="datenschutz" name="datenschutz" required />
+					<label for="datenschutz">
+						Ich akzeptiere die <strong>Datenschutzbestimmungen</strong>.
+					</label>
+				</p>
+				<p>
+					<button type="submit">Registrieren</button>
+					<button type="reset">Zurücksetzen</button>
+				</p>
+			</form>
+
+			<nav>
+				<a href="#home">Startseite</a> | <a href="#about">Über mich</a> |
+				<a href="#contact">Kontakt</a>
+			</nav>
+
+			<p>
+				<a href="https://www.google.com" target="_blank">Google</a> |
+				<a href="https://www.youtube.com" target="_blank">YouTube</a>
+			</p>
+
+			<address>
+				Kontakt:
+				<a href="mailto:reshad.mandozaie@swisscom.com">info@example.com</a>
+			</address>
+		</footer>
+	</body>
+</html>
